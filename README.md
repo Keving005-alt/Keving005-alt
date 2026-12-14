@@ -1,37 +1,49 @@
-<h1 align="center">Hi, I'm Kevin 👋</h1>
+<div align="center">
 
-<p align="center"><b>Backend Developer · Software Engineering Student (6th semester)</b></p>
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:6a11cb,100:ff0080&height=240&section=header&text=KEVIN&fontSize=90&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Backend%20Developer%20%E2%9A%A1%20Software%20Engineering%20Student&descAlignY=60&descSize=20" alt="Kevin, Backend Developer" />
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=26&pause=900&color=C084FC&center=true&vCenter=true&width=700&height=60&lines=Java+%E2%98%95+%26+Python+%F0%9F%90%8D;Spring+Boot+%E2%9A%94%EF%B8%8F+FastAPI;Building+REST+APIs;Designing+databases;I+use+Gentoo%2C+btw+%F0%9F%90%A7" alt="Java, Python, Spring Boot, FastAPI" />
+
+<img src="https://komarev.com/ghpvc/?username=Keving005-alt&color=blueviolet&style=for-the-badge&label=PROFILE+VIEWS" alt="Profile views" />
+
+</div>
 
 ---
 
-### About me
+## 🧙 About me
 
-I'm a software engineering student focused on backend development and databases.
-I enjoy designing data models, building REST APIs and writing clean, maintainable code in **Java** and **Python**.
+```python
+class Kevin(Developer):
+    role      = "Backend Developer"
+    studying  = "Software Engineering, 6th semester"
+    languages = ["Java", "Python"]
+    backend   = ["Spring Boot", "FastAPI", "REST APIs"]
+    databases = ["MySQL", "PostgreSQL", "MongoDB"]
+    os        = "Gentoo Linux"  # compiled with patience
 
-- 🔭 Currently building backend and web projects
-- 🌱 Learning more about Spring Boot, Docker and software architecture
-- 💬 Ask me about Java, Python and SQL
+    def current_quest(self):
+        return "Write clean, fast and maintainable backends"
+```
 
-### Languages
+## ⚔️ Arsenal
 
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+<div align="center">
+<img src="https://skillicons.dev/icons?i=java,py,spring,fastapi,mysql,postgres,mongodb,git,docker,linux&perline=5&theme=dark" alt="Java, Python, Spring, FastAPI, MySQL, PostgreSQL, MongoDB, Git, Docker, Linux" />
+</div>
 
-### Backend
+## 📊 Stats
 
-![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-![REST API](https://img.shields.io/badge/REST_APIs-555555?style=for-the-badge)
+<div align="center">
+<img height="180" src="https://github-readme-stats.vercel.app/api?username=Keving005-alt&show_icons=true&theme=radical&hide_border=true" alt="GitHub stats" />
+<img height="180" src="https://github-profile-summary-cards.vercel.app/api/cards/repos-per-language?username=Keving005-alt&theme=radical" alt="Repos per language" />
+<br/>
+<img src="https://streak-stats.demolab.com?user=Keving005-alt&theme=radical&hide_border=true" alt="Contribution streak" />
+</div>
 
-### Databases
+## 🐍 Feeding the snake
 
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+<div align="center">
+<img width="100%" src="https://raw.githubusercontent.com/Keving005-alt/Keving005-alt/output/snake.svg" alt="Snake eating my contributions" />
+</div>
 
-### Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Linux](https://img.shields.io/badge/Gentoo_Linux-54487A?style=for-the-badge&logo=gentoo&logoColor=white)
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:ff0080,50:6a11cb,100:0f0c29&height=130&section=footer" alt="" />
